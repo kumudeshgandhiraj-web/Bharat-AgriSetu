@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Illustrative botanical sprig, not a species identification">
+<rect width="320" height="180" rx="16" fill="#eef5e9"/>
+<path d="M160 160 C158 125 164 90 159 30" fill="none" stroke="#47794b" stroke-width="7" stroke-linecap="round"/>
+<g fill="#75a96d" stroke="#47794b" stroke-width="2">
+<ellipse cx="126" cy="124" rx="32" ry="14" transform="rotate(28 126 124)"/>
+<ellipse cx="194" cy="111" rx="33" ry="14" transform="rotate(-28 194 111)"/>
+<ellipse cx="125" cy="86" rx="30" ry="13" transform="rotate(28 125 86)"/>
+<ellipse cx="193" cy="69" rx="30" ry="13" transform="rotate(-28 193 69)"/>
+<ellipse cx="145" cy="48" rx="25" ry="11" transform="rotate(38 145 48)"/>
+<ellipse cx="180" cy="34" rx="24" ry="10" transform="rotate(-35 180 34)"/>
+</g>
+<g fill="#d5a85c"><circle cx="151" cy="25" r="5"/><circle cx="166" cy="18" r="4"/><circle cx="174" cy="27" r="5"/></g>
+</svg>
